@@ -6,4 +6,9 @@
 
  ## System Information
                          System Name : TSO Inventory.
-                         System version : 1.0 .
+                         System version : 1.0
+
+ ## Branches information
+                       three branches have been made 
+                       two branches commit with a same baseline  
+                       
