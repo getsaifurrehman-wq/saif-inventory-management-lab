@@ -3,10 +3,11 @@
     "version" : "1.0",
     "required_fields": [
         "ID",
-        "Name"
+        "Name",
+        "Quantity"
 
 
     ],
-    "low_stock_threshold": 5,
+    "low_stock_threshold": 10,
     "inventory_tracking": false
 }

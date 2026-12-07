@@ -11,4 +11,9 @@
                     saif-inventory-management-lab : config/inventory.json
                     saif-inventory-management-lab : docs/reqiurements.md
                     saif-inventory-management-lab : evidence/assessments.md
+ ### branches
+             main
+             training integration
+             quantity management
+             location tracking                   
                                                          
