@@ -1,10 +1,14 @@
-# TSO Ivnentory Requirements
-                          Every product must have a unique ID.
-                          Every product must have a Name.
-                          location is added in requiremets
-                          Initial low-stok threshold is 5.
-                          Inventory tracking is enabled.
+# TSO Inventory Requirements
 
- ## System Information
-                         System Name : TSO Inventory.
-                         System version : 1.0 .
+## Required Fields
+          ID is required.
+          Name is required.
+          Quantity is required.
+           Location is required.
+
+## Inventory Settings
+             Low-stock threshold: 10.
+              Inventory tracking: Enabled.
+
+## Version
+1.0

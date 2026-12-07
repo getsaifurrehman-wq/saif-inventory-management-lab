@@ -1,13 +1,14 @@
 {
-    "system-name": "TSO Inventory",
+    "system_name": "TSO Inventory",
     "version" : "1.0",
     "required_fields": [
         "ID",
         "Name",
-        "location"
+        "Quantity",
+        "Location"
 
 
     ],
-    "low_stock_threshold": 5,
+    "low_stock_threshold": 10,
     "inventory_tracking": true
 }
