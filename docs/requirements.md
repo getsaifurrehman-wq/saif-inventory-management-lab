@@ -1,16 +1,14 @@
-# TSO Ivnentory Requirements
-                         Product ID is required.
-                          Product name is required.
-                          Product Qunatity is required.
-                          low-stock thresshold: 10
-                          Inventory tracking: Disabled
+# TSO Inventory Requirements
 
- ## System Information
-                         System Name : TSO Inventory.
-                         System version : 1.0
+## Required Fields
+          ID is required.
+          Name is required.
+          Quantity is required.
+           Location is required.
 
- ## Branches information
-                       three branches have been made 
-                       two branches commit with a same baseline  
+## Inventory Settings
+             Low-stock threshold: 10.
+              Inventory tracking: Enabled.
 
-                       
+## Version
+1.0
